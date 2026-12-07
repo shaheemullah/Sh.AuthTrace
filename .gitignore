@@ -1,0 +1,17 @@
+
+# User credentials
+users.json
+
+# Generated authentication logs
+logs/
+
+# Generated security reports
+reports/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.env
