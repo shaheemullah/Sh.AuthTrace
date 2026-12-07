@@ -34,13 +34,14 @@ ShAuthTrace/
 │
 ├── app.py
 ├── README.md
+├── requirements.txt
 ├── .gitignore
 │
 ├── logs/
-│   └── auth\_events.csv
+│   └── auth_events.csv
 │
 └── reports/
-    └── security\_summary.csv
+    └── security_summary.csv
 ```
 
 **Note:** The `logs/` and `reports/` folders and their CSV files are generated automatically when the application runs. They do not need to be uploaded to GitHub.
