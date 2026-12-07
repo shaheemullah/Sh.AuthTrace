@@ -115,14 +115,14 @@ A cybersecurity learning project focused on authentication security and login ac
 ### 1. Account Creation and Login
 ![Account Creation and Login](screenshots/createlogin_account.png)
 
-### 2. User Data Storage
+### 2. User Data Storage (`users.json`)
 ![User Data Storage](screenshots/userdata.png)
 
 ### 3. Security Analysis
 ![Security Analysis](screenshots/security_analysis.png)
 
-### 4. Generated Security Reports
+### 4. Generated Security Reports (`security_summary.csv`)
 ![Generated Reports](screenshots/reports.png)
 
-### 5. Authentication Logs
+### 5. Authentication Logs (`auth_events.csv`)
 ![Authentication Logs](screenshots/logs.png)
