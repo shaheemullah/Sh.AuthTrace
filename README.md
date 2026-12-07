@@ -84,7 +84,7 @@ The security analysis feature examines failed login attempts and flags usernames
 The generated security summary is saved in:
 
 ```text
-reports/security\_summary.csv
+reports/security_summary.csv
 ```
 
 ## Project Limitations
