@@ -109,3 +109,20 @@ reports/security\_summary.csv
 
 A cybersecurity learning project focused on authentication security and login activity monitoring.
 
+
+## Screenshots
+
+### 1. Account Creation and Login
+![Account Creation and Login](screenshots/createlogin_account.png)
+
+### 2. User Data Storage
+![User Data Storage](screenshots/userdata.png)
+
+### 3. Security Analysis
+![Security Analysis](screenshots/security_analysis.png)
+
+### 4. Generated Security Reports
+![Generated Reports](screenshots/reports.png)
+
+### 5. Authentication Logs
+![Authentication Logs](screenshots/logs.png)
